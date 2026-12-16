@@ -1,0 +1,26 @@
+PLANO PRATO LEVE — Roteiro de narração (anúncio 57s, 9:16)
+Voz sugerida: feminina, calorosa, ritmo animado. Grave cada fala dentro do tempo indicado
+(as legendas do vídeo já estão sincronizadas com estes tempos).
+
+TEMPO        | FALA                                              | CENA
+00:00.3-00:02.8 | Você já tentou de tudo pra emagrecer...           | Ana na balança, +2 kg em vermelho
+00:02.8-00:05.0 | ...e nada funcionou?                              | Ana na balança, +2 kg em vermelho
+00:05.0-00:08.2 | Dieta chata, receita que leva horas...            | Receita de 3h20, relógio e carteira
+00:08.2-00:10.8 | ...e mercado que pesa no bolso.                   | Receita de 3h20, relógio e carteira
+00:10.8-00:13.8 | No fim, você desiste...                           | Geladeira à noite, junk food
+00:13.8-00:16.8 | ...e come qualquer coisa.                         | Geladeira à noite, junk food
+00:16.8-00:19.8 | E se emagrecer fosse simples?                     | Lâmpada verde acende
+00:19.8-00:22.6 | Conheça o Plano Prato Leve:                       | Revelação do celular com o guia
+00:22.6-00:26.4 | seu guia pra comer bem sem complicação.           | Revelação do celular com o guia
+00:26.4-00:30.0 | Cardápio semanal pronto: é só seguir.             | Cardápio da semana com checks
+00:30.0-00:34.0 | Receitas rápidas de até 15 minutos.               | Ana cozinhando, timer de 15 min
+00:34.0-00:37.4 | E lista de compras pronta...                      | Lista de compras + carrinho
+00:37.4-00:40.4 | ...zero estresse no mercado.                      | Lista de compras + carrinho
+00:40.4-00:43.6 | Mais leveza, mais energia...                      | Ana pulando, balança verde
+00:43.6-00:46.6 | ...e você no controle.                            | Ana pulando, balança verde
+00:46.6-00:50.2 | Tudo isso por apenas R$ 9,90.                     | Preço R$ 9,90 + botão SAIBA MAIS
+00:50.2-00:53.6 | Clique em Saiba Mais                              | Preço R$ 9,90 + botão SAIBA MAIS
+00:53.6-00:57.0 | e comece hoje!                                    | Preço R$ 9,90 + botão SAIBA MAIS
+
+Texto corrido:
+Você já tentou de tudo pra emagrecer e nada funcionou? Dieta chata, receita que leva horas e mercado que pesa no bolso. No fim, você desiste e come qualquer coisa. E se emagrecer fosse simples? Conheça o Plano Prato Leve: seu guia pra comer bem sem complicação. Cardápio semanal pronto: é só seguir. Receitas rápidas de até 15 minutos. E lista de compras pronta zero estresse no mercado. Mais leveza, mais energia e você no controle. Tudo isso por apenas R$ 9,90. Clique em Saiba Mais e comece hoje!

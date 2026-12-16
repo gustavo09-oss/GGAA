@@ -1,0 +1,48 @@
+{
+  "fps": 30,
+  "duration": 57,
+  "scenes": [
+    {"id": "hook", "start": 0, "end": 5.0},
+    {"id": "chaos", "start": 5.0, "end": 10.8},
+    {"id": "fridge", "start": 10.8, "end": 16.8},
+    {"id": "idea", "start": 16.8, "end": 19.8},
+    {"id": "product", "start": 19.8, "end": 26.4},
+    {"id": "menu", "start": 26.4, "end": 30.0},
+    {"id": "cook", "start": 30.0, "end": 34.0},
+    {"id": "shop", "start": 34.0, "end": 40.4},
+    {"id": "happy", "start": 40.4, "end": 46.6},
+    {"id": "cta", "start": 46.6, "end": 57.0}
+  ],
+  "captions": [
+    {"start": 0.3, "end": 2.8, "text": "Você já tentou *de tudo* pra emagrecer..."},
+    {"start": 2.8, "end": 5.0, "text": "...e *nada* funcionou?"},
+    {"start": 5.0, "end": 8.2, "text": "Dieta chata, receita que leva *horas*..."},
+    {"start": 8.2, "end": 10.8, "text": "...e mercado que *pesa no bolso*."},
+    {"start": 10.8, "end": 13.8, "text": "No fim, você *desiste*..."},
+    {"start": 13.8, "end": 16.8, "text": "...e come *qualquer coisa*."},
+    {"start": 16.8, "end": 19.8, "text": "E se emagrecer fosse *simples*?"},
+    {"start": 19.8, "end": 22.6, "text": "Conheça o *Plano Prato Leve*:"},
+    {"start": 22.6, "end": 26.4, "text": "seu guia pra *comer bem* sem complicação."},
+    {"start": 26.4, "end": 30.0, "text": "*Cardápio semanal* pronto: é só seguir."},
+    {"start": 30.0, "end": 34.0, "text": "Receitas rápidas de *até 15 minutos*."},
+    {"start": 34.0, "end": 37.4, "text": "E *lista de compras* pronta..."},
+    {"start": 37.4, "end": 40.4, "text": "...zero *estresse* no mercado."},
+    {"start": 40.4, "end": 43.6, "text": "Mais *leveza*, mais *energia*..."},
+    {"start": 43.6, "end": 46.6, "text": "...e você no *controle*."},
+    {"start": 46.6, "end": 50.2, "text": "Tudo isso por apenas *R$ 9,90*."},
+    {"start": 50.2, "end": 53.6, "text": "Clique em *Saiba Mais*"},
+    {"start": 53.6, "end": 57.0, "text": "e comece *hoje*!"}
+  ],
+  "sfx": [
+    {"t": 0.15, "type": "pop"}, {"t": 1.0, "type": "pop"}, {"t": 2.8, "type": "pop"},
+    {"t": 4.85, "type": "whoosh"}, {"t": 5.3, "type": "pop"}, {"t": 6.4, "type": "pop"}, {"t": 8.4, "type": "pop"}, {"t": 9.0, "type": "pop"},
+    {"t": 10.65, "type": "whoosh"}, {"t": 11.2, "type": "pop"}, {"t": 13.8, "type": "pop"}, {"t": 14.4, "type": "pop"}, {"t": 15.0, "type": "pop"},
+    {"t": 16.65, "type": "whoosh"}, {"t": 17.4, "type": "pop"},
+    {"t": 19.65, "type": "whoosh"}, {"t": 20.1, "type": "pop"}, {"t": 22.8, "type": "pop"},
+    {"t": 26.25, "type": "whoosh"}, {"t": 26.8, "type": "pop"}, {"t": 27.1, "type": "pop"}, {"t": 27.4, "type": "pop"}, {"t": 27.7, "type": "pop"}, {"t": 28.0, "type": "pop"}, {"t": 28.3, "type": "pop"}, {"t": 28.6, "type": "pop"},
+    {"t": 29.85, "type": "whoosh"}, {"t": 30.3, "type": "pop"}, {"t": 33.4, "type": "pop"},
+    {"t": 33.85, "type": "whoosh"}, {"t": 34.3, "type": "pop"}, {"t": 35.6, "type": "pop"}, {"t": 36.4, "type": "pop"}, {"t": 37.2, "type": "pop"}, {"t": 38.0, "type": "pop"}, {"t": 38.8, "type": "pop"},
+    {"t": 40.25, "type": "whoosh"}, {"t": 40.7, "type": "pop"}, {"t": 41.6, "type": "pop"}, {"t": 43.8, "type": "pop"},
+    {"t": 46.45, "type": "whoosh"}, {"t": 46.9, "type": "pop"}, {"t": 50.4, "type": "pop"}, {"t": 51.6, "type": "pop"}, {"t": 53.0, "type": "pop"}, {"t": 54.4, "type": "pop"}, {"t": 55.8, "type": "pop"}
+  ]
+}
