@@ -8,7 +8,7 @@ const W = 1080;
 
 /* ---------- objetos ---------- */
 
-const Scale: React.FC<{f: number; color: string; label: string; arrow?: 'up' | 'down'}> = ({f, color, label, arrow}) => {
+export const Scale: React.FC<{f: number; color: string; label: string; arrow?: 'up' | 'down'}> = ({f, color, label, arrow}) => {
   const blink = Math.floor(f / 8) % 2 === 0;
   return (
     <g>
@@ -26,21 +26,21 @@ const Scale: React.FC<{f: number; color: string; label: string; arrow?: 'up' | '
   );
 };
 
-const XMark: React.FC<{c?: string}> = ({c = RED}) => (
+export const XMark: React.FC<{c?: string}> = ({c = RED}) => (
   <g>
     <circle r={60} fill={c} />
     <path d="M-24 -24 L24 24 M24 -24 L-24 24" {...stroke} stroke="#fff" strokeWidth={14} />
   </g>
 );
 
-const Check: React.FC<{r?: number}> = ({r = 60}) => (
+export const Check: React.FC<{r?: number}> = ({r = 60}) => (
   <g>
     <circle r={r} fill={GREEN} />
     <path d={`M${-r * 0.42} 0 L${-r * 0.1} ${r * 0.32} L${r * 0.45} ${-r * 0.3}`} {...stroke} stroke="#fff" strokeWidth={r * 0.22} />
   </g>
 );
 
-const Recipe: React.FC = () => (
+export const Recipe: React.FC = () => (
   <g>
     <path d="M-90 -150 L90 -150 L90 150 L-90 150 Z" {...stroke} fill="#fff" />
     <Txt y={-112} size={28}>RECEITA</Txt>
@@ -51,7 +51,7 @@ const Recipe: React.FC = () => (
   </g>
 );
 
-const Clock: React.FC<{f: number}> = ({f}) => (
+export const Clock: React.FC<{f: number}> = ({f}) => (
   <g>
     <circle r={80} {...stroke} fill="#fff" />
     <path d="M-30 -92 L30 -92" {...stroke} />
@@ -61,7 +61,7 @@ const Clock: React.FC<{f: number}> = ({f}) => (
   </g>
 );
 
-const Wallet: React.FC<{f: number; start: number}> = ({f, start}) => (
+export const Wallet: React.FC<{f: number; start: number}> = ({f, start}) => (
   <g>
     {[0, 1, 2].map((i) => {
       const t = ((f - start + i * 9) % 30) / 30;
@@ -78,7 +78,7 @@ const Wallet: React.FC<{f: number; start: number}> = ({f, start}) => (
   </g>
 );
 
-const Fridge: React.FC<{open: number}> = ({open}) => (
+export const Fridge: React.FC<{open: number}> = ({open}) => (
   <g>
     <rect x={-150} y={-330} width={300} height={600} rx={24} {...stroke} fill="#FFF6C8" />
     {[-180, -40, 100].map((yy) => (
@@ -92,7 +92,7 @@ const Fridge: React.FC<{open: number}> = ({open}) => (
   </g>
 );
 
-const Pizza: React.FC = () => (
+export const Pizza: React.FC = () => (
   <g>
     <path d="M-60 -50 L60 -50 L0 80 Z" {...stroke} fill="#F7C873" />
     <path d="M-66 -54 Q0 -80 66 -54" {...stroke} strokeWidth={14} />
@@ -101,14 +101,14 @@ const Pizza: React.FC = () => (
   </g>
 );
 
-const Donut: React.FC = () => (
+export const Donut: React.FC = () => (
   <g>
     <circle r={55} {...stroke} fill="#F2A7B5" />
     <circle r={18} {...stroke} fill={BG} />
   </g>
 );
 
-const Fries: React.FC = () => (
+export const Fries: React.FC = () => (
   <g>
     {[-30, -12, 6, 24].map((xx, i) => (
       <rect key={i} x={xx} y={-70 + (i % 2) * 14} width={14} height={70} {...stroke} fill={YELLOW} strokeWidth={5} />
@@ -117,7 +117,7 @@ const Fries: React.FC = () => (
   </g>
 );
 
-const Bulb: React.FC<{f: number}> = ({f}) => {
+export const Bulb: React.FC<{f: number}> = ({f}) => {
   const g = 1 + Math.sin(f / 4) * 0.08;
   return (
     <g>
@@ -133,7 +133,7 @@ const Bulb: React.FC<{f: number}> = ({f}) => {
   );
 };
 
-const Plate: React.FC<{r?: number}> = ({r = 60}) => (
+export const Plate: React.FC<{r?: number}> = ({r = 60}) => (
   <g>
     <circle r={r} {...stroke} fill="#fff" strokeWidth={6} />
     <circle r={r * 0.65} {...stroke} fill="none" strokeWidth={4} />
@@ -165,7 +165,7 @@ export const Phone: React.FC<{f: number; s?: number}> = ({f}) => {
   );
 };
 
-const Sparkle: React.FC<{f: number; c?: string}> = ({f, c = GREEN}) => {
+export const Sparkle: React.FC<{f: number; c?: string}> = ({f, c = GREEN}) => {
   const k = 0.7 + Math.abs(Math.sin(f / 6)) * 0.5;
   return (
     <g transform={`scale(${k}) rotate(${f * 2})`}>

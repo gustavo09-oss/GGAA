@@ -1,6 +1,7 @@
 # Anúncio "Plano Prato Leve" (Remotion)
 
-- `out/Plano_Prato_Leve_anuncio.mp4` — vídeo final (1080x1920, 30fps, H.264, 57s, SFX sem música, sem voz)
+- `out/Plano_Prato_Leve_anuncio_v2.mp4` — versão 2 (58,8s): cenários, demo do app, figurante, câmera, confete, carimbos
+- `out/Plano_Prato_Leve_anuncio.mp4` — versão 1 (57s), mais simples
 - `out/roteiro_narracao.txt` — roteiro com tempos para gravar a narração
 - `src/timeline.json` — cenas, legendas (palavra-chave entre `*`) e eventos de SFX
 

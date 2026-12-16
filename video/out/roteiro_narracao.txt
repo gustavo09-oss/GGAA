@@ -1,26 +1,28 @@
-PLANO PRATO LEVE — Roteiro de narração (anúncio 57s, 9:16)
-Voz sugerida: feminina, calorosa, ritmo animado. Grave cada fala dentro do tempo indicado
-(as legendas do vídeo já estão sincronizadas com estes tempos).
+PLANO PRATO LEVE — Roteiro de narração v2 (anúncio 58,8s, 9:16)
+Voz sugerida: feminina, calorosa, ritmo animado. As legendas do vídeo já seguem estes tempos.
 
 TEMPO        | FALA                                              | CENA
-00:00.3-00:02.8 | Você já tentou de tudo pra emagrecer...           | Ana na balança, +2 kg em vermelho
-00:02.8-00:05.0 | ...e nada funcionou?                              | Ana na balança, +2 kg em vermelho
-00:05.0-00:08.2 | Dieta chata, receita que leva horas...            | Receita de 3h20, relógio e carteira
-00:08.2-00:10.8 | ...e mercado que pesa no bolso.                   | Receita de 3h20, relógio e carteira
-00:10.8-00:13.8 | No fim, você desiste...                           | Geladeira à noite, junk food
-00:13.8-00:16.8 | ...e come qualquer coisa.                         | Geladeira à noite, junk food
-00:16.8-00:19.8 | E se emagrecer fosse simples?                     | Lâmpada verde acende
-00:19.8-00:22.6 | Conheça o Plano Prato Leve:                       | Revelação do celular com o guia
-00:22.6-00:26.4 | seu guia pra comer bem sem complicação.           | Revelação do celular com o guia
-00:26.4-00:30.0 | Cardápio semanal pronto: é só seguir.             | Cardápio da semana com checks
-00:30.0-00:34.0 | Receitas rápidas de até 15 minutos.               | Ana cozinhando, timer de 15 min
-00:34.0-00:37.4 | E lista de compras pronta...                      | Lista de compras + carrinho
-00:37.4-00:40.4 | ...zero estresse no mercado.                      | Lista de compras + carrinho
-00:40.4-00:43.6 | Mais leveza, mais energia...                      | Ana pulando, balança verde
-00:43.6-00:46.6 | ...e você no controle.                            | Ana pulando, balança verde
-00:46.6-00:50.2 | Tudo isso por apenas R$ 9,90.                     | Preço R$ 9,90 + botão SAIBA MAIS
-00:50.2-00:53.6 | Clique em Saiba Mais                              | Preço R$ 9,90 + botão SAIBA MAIS
-00:53.6-00:57.0 | e comece hoje!                                    | Preço R$ 9,90 + botão SAIBA MAIS
+00:00.2-00:02.6 | Você já tentou de tudo pra emagrecer...           | Banheiro: Ana sobe na balança, número gira e dá +2 kg
+00:02.6-00:04.6 | ...e nada funcionou?                              | Banheiro: Ana sobe na balança, número gira e dá +2 kg
+00:04.6-00:07.6 | Dieta chata, receita que leva horas...            | Cozinha: receita desenrolando (passo 27/40), relógio 3h20, nota do mercado R$ 287
+00:07.6-00:10.4 | ...e mercado que pesa no bolso.                   | Cozinha: receita desenrolando (passo 27/40), relógio 3h20, nota do mercado R$ 287
+00:10.4-00:13.2 | No fim, você desiste...                           | Cozinha à noite (02:14): geladeira aberta, pizza, donut, batata
+00:13.2-00:15.8 | ...e come qualquer coisa.                         | Cozinha à noite (02:14): geladeira aberta, pizza, donut, batata
+00:15.8-00:18.8 | E se emagrecer fosse simples?                     | Raios + lâmpada verde + carimbo SIMPLES!
+00:18.8-00:21.8 | Conheça o Plano Prato Leve:                       | Demo do app no celular: capa > cardápio > receita > lista (dedo deslizando)
+00:21.8-00:26.0 | tudo que você precisa, no seu celular.            | Demo do app no celular: capa > cardápio > receita > lista (dedo deslizando)
+00:26.0-00:28.6 | Cardápio semanal pronto...                        | Cardápio da semana: dias passando, café/almoço/jantar
+00:28.6-00:31.0 | café, almoço e jantar: é só seguir.               | Cardápio da semana: dias passando, café/almoço/jantar
+00:31.0-00:33.8 | Receitas rápidas de até 15 minutos...             | Ingredientes voando pra panela, timer 15 min, omelete PRONTO!
+00:33.8-00:36.4 | ...com ingredientes simples.                      | Ingredientes voando pra panela, timer 15 min, omelete PRONTO!
+00:36.4-00:39.2 | E lista de compras pronta:                        | Mercado: Ana com carrinho, itens voando, lista marcando
+00:39.2-00:42.0 | zero estresse no mercado.                         | Mercado: Ana com carrinho, itens voando, lista marcando
+00:42.0-00:44.8 | Mais leveza, mais energia...                      | Parque: Ana correndo, amiga elogia, barra de ENERGIA, confete
+00:44.8-00:47.4 | ...e você no controle.                            | Parque: Ana correndo, amiga elogia, barra de ENERGIA, confete
+00:47.4-00:50.0 | Você recebe tudo isso...                          | Card VOCÊ RECEBE + etiqueta R$ 9,90
+00:50.0-00:52.6 | ...por apenas R$ 9,90.                            | Card VOCÊ RECEBE + etiqueta R$ 9,90
+00:52.6-00:55.6 | Clique em Saiba Mais                              | Botão SAIBA MAIS pulsando + mão clicando
+00:55.6-00:58.8 | e comece hoje!                                    | Botão SAIBA MAIS pulsando + mão clicando
 
 Texto corrido:
-Você já tentou de tudo pra emagrecer e nada funcionou? Dieta chata, receita que leva horas e mercado que pesa no bolso. No fim, você desiste e come qualquer coisa. E se emagrecer fosse simples? Conheça o Plano Prato Leve: seu guia pra comer bem sem complicação. Cardápio semanal pronto: é só seguir. Receitas rápidas de até 15 minutos. E lista de compras pronta zero estresse no mercado. Mais leveza, mais energia e você no controle. Tudo isso por apenas R$ 9,90. Clique em Saiba Mais e comece hoje!
+Você já tentou de tudo pra emagrecer e nada funcionou? Dieta chata, receita que leva horas e mercado que pesa no bolso. No fim, você desiste e come qualquer coisa. E se emagrecer fosse simples? Conheça o Plano Prato Leve: tudo que você precisa, no seu celular. Cardápio semanal pronto café, almoço e jantar: é só seguir. Receitas rápidas de até 15 minutos com ingredientes simples. E lista de compras pronta: zero estresse no mercado. Mais leveza, mais energia e você no controle. Você recebe tudo isso por apenas R$ 9,90. Clique em Saiba Mais e comece hoje!

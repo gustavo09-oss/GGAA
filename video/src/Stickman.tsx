@@ -24,6 +24,9 @@ export const POSES: Record<string, Pose> = {
   eat: {la: [-30, -60], ra: [30, -169], ll: [-12, -6], rl: [12, 6]},
   reach: {la: [-22, -12], ra: [80, 70], ll: [-14, -6], rl: [18, 10]},
   pushCart: {la: [45, 65], ra: [50, 70], ll: [-12, -6], rl: [12, 6]},
+  run: {la: [60, 150], ra: [-40, 60], ll: [0, 0], rl: [0, 0]},
+  stir: {la: [-22, -12], ra: [40, 100], ll: [-12, -6], rl: [12, 6]},
+  wave: {la: [-22, -12], ra: [140, -170], ll: [-12, -6], rl: [12, 6]},
   shrug: {la: [-60, -150], ra: [60, 150], ll: [-12, -6], rl: [12, 6]},
 };
 
@@ -64,13 +67,15 @@ export const Ana: React.FC<{
   jump?: number;
   thumb?: boolean;
   walk?: boolean;
-}> = ({frame, x, y, s = 1.6, pose, mood = 'neutral', face = 1, jump = 0, thumb = false, walk = false}) => {
+  walkSpeed?: number;
+  friend?: boolean;
+}> = ({frame, x, y, s = 1.6, pose, mood = 'neutral', face = 1, jump = 0, thumb = false, walk = false, walkSpeed = 4, friend = false}) => {
   const breath = Math.sin(frame / 11);
   const bob = breath * 4;
   const sway = Math.sin(frame / 23) * 2.5;
   let p = pose;
   if (walk) {
-    const w = Math.sin(frame / 4) * 28;
+    const w = Math.sin(frame / walkSpeed) * 28;
     p = {...pose, ll: [-w, -w - 10], rl: [w, w - 10]};
   }
   const legL = 100;
@@ -141,19 +146,22 @@ export const Ana: React.FC<{
         {/* cabeça */}
         <g transform={`rotate(${tilt} 0 ${neckY})`}>
           {/* rabo de cavalo (atrás da cabeça) */}
-          <g transform={`translate(${-face * 44} ${headY - 34}) rotate(${-face * (25 + tail)})`}>
+          {!friend && <g transform={`translate(${-face * 44} ${headY - 34}) rotate(${-face * (25 + tail)})`}>
             <path
               d={`M0 0 C ${-face * 40} 10, ${-face * 58} 60, ${-face * 30} 110 C ${-face * 20} 70, ${-face * 4} 40, 0 0 Z`}
               fill={INK}
             />
             <circle cx={-face * 4} cy={6} r={9} fill={BG} />
-          </g>
+          </g>}
           <circle cx={0} cy={headY} r={56} fill={BG} />
           {/* franja / cabelo */}
+          {friend ? (
+            <path d={`M-58 ${headY - 6} L-62 ${headY - 40} L-40 ${headY - 52} L-30 ${headY - 76} L-6 ${headY - 62} L10 ${headY - 82} L26 ${headY - 62} L50 ${headY - 70} L48 ${headY - 44} L62 ${headY - 24} L58 ${headY - 6} Q0 ${headY - 40} -58 ${headY - 6} Z`} fill={INK} />
+          ) : (
           <path
             d={`M-56 ${headY - 4} A56 56 0 0 1 56 ${headY - 4} Q ${face * 10} ${headY - 34} ${-face * 30} ${headY - 18} Q -40 ${headY - 12} -56 ${headY - 4} Z`}
             fill={INK}
-          />
+          />)}
           {/* olhos */}
           {blink ? (
             <g>

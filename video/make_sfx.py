@@ -22,7 +22,30 @@ def whoosh():
     env = np.sin(np.pi * t / t[-1]) ** 2
     return sm * env * 0.9
 
-snd = {'pop': pop(), 'whoosh': whoosh()}
+def tone(freqs, dur, decay, amp=0.4):
+    n = int(SR * dur); t = np.arange(n) / SR
+    return sum(np.sin(2 * np.pi * fr * t) for fr in freqs) / len(freqs) * np.exp(-t * decay) * amp
+
+def thud():
+    n = int(SR * 0.25); t = np.arange(n) / SR
+    f = 160 * np.exp(-t * 12) + 45
+    return (np.sin(2 * np.pi * np.cumsum(f) / SR) * np.exp(-t * 16) + rng.standard_normal(n) * np.exp(-t * 60) * 0.3) * 0.9
+
+def tick():
+    return tone([2200], 0.04, 120, 0.35)
+
+def steps():
+    out = np.zeros(int(SR * 0.8))
+    for k in range(4):
+        s = tone([120, 90], 0.08, 50, 0.5) + rng.standard_normal(int(SR * 0.08)) * np.exp(-np.arange(int(SR * 0.08)) / SR * 80) * 0.2
+        i = int(k * 0.2 * SR); out[i:i + len(s)] += s
+    return out
+
+snd = {'pop': pop(), 'whoosh': whoosh(), 'swipe': whoosh() * 0.6, 'thud': thud(), 'tick': tick(), 'steps': steps(),
+       'ding': np.concatenate([tone([1318, 2637], 0.08, 20, 0.35), tone([1760, 3520], 0.5, 9, 0.35)])}
+# whoosh automático em cada troca de cena
+for sc in tl['scenes'][1:]:
+    tl['sfx'].append({'t': max(0, sc['start'] - 0.15), 'type': 'whoosh'})
 for e in tl['sfx']:
     s = snd[e['type']]; i = int(e['t'] * SR)
     out[i:i + len(s)] += s

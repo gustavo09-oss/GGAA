@@ -2,11 +2,12 @@ import React from 'react';
 import {AbsoluteFill, Sequence, useCurrentFrame, interpolate, Easing, Audio, staticFile} from 'remotion';
 import TL from './timeline.json';
 import {BG, YELLOW, sec, FONT} from './lib';
-import {Doodles, SceneHook, SceneChaos, SceneFridge, SceneIdea, SceneProduct, SceneMenu, SceneCook, SceneShop, SceneHappy, SceneCTA} from './Scenes';
+import {Doodles} from './Scenes';
+import {S_Hook, S_Chaos, S_Fridge, S_Idea, S_Product, S_Menu, S_Cook, S_Shop, S_Happy, S_Offer, S_CTA} from './Scenes2';
 
 const MAP: Record<string, React.FC<{start: number}>> = {
-  hook: SceneHook, chaos: SceneChaos, fridge: SceneFridge, idea: SceneIdea, product: SceneProduct,
-  menu: SceneMenu, cook: SceneCook, shop: SceneShop, happy: SceneHappy, cta: SceneCTA,
+  hook: S_Hook, chaos: S_Chaos, fridge: S_Fridge, idea: S_Idea, product: S_Product, menu: S_Menu,
+  cook: S_Cook, shop: S_Shop, happy: S_Happy, offer: S_Offer, cta: S_CTA,
 };
 const OUT = 6; // frames de sobreposição (whip)
 
@@ -21,6 +22,18 @@ const Whip: React.FC<{len: number; first: boolean; last: boolean; children: Reac
       {children}
     </AbsoluteFill>
   );
+};
+
+/** câmera: zoom lento contínuo + "punch-in" nos momentos-chave */
+const Cam: React.FC<{len: number; punch: number[]; start: number; children: React.ReactNode}> = ({len, punch, start, children}) => {
+  const f = useCurrentFrame();
+  let z = 1 + 0.07 * (f / len);
+  for (const p of punch) {
+    const d = f - sec(p - start);
+    if (d >= 0 && d < 14) z += 0.07 * Math.sin((d / 14) * Math.PI) * (1 - d / 14);
+  }
+  const dx = Math.sin(f / 40) * 10;
+  return <g transform={`translate(${540 + dx} 820) scale(${z}) translate(-540 -820)`}>{children}</g>;
 };
 
 const Caption: React.FC<{text: string; len: number}> = ({text, len}) => {
@@ -58,7 +71,9 @@ export const Main: React.FC = () => {
           <Sequence key={s.id} from={from} durationInFrames={len}>
             <Whip len={len} first={i === 0} last={last}>
               <svg width={1080} height={1920} viewBox="0 0 1080 1920">
-                <g transform="translate(81 40) scale(0.85)"><Comp start={s.start} /></g>
+                <Cam len={len} punch={(s as any).punch ?? []} start={s.start}>
+                  <g transform="translate(81 40) scale(0.85)"><Comp start={s.start} /></g>
+                </Cam>
               </svg>
             </Whip>
           </Sequence>
